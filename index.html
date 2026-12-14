@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Flavour Lab</title>
+  <meta name="description" content="Flavour Lab is a recipe hub with dishes and drinks from Chinese, Italian, Spanish and Pakistani cuisines.">
+
+  <!-- Google Fonts: Playfair Display (headings) and Open Sans (body text) -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Shared stylesheet (same file on every page) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Header: logo + navigation bar (same on every page) ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- Logo: replace images/logo.jpg to change it -->
+      <a href="index.html"><img class="logo" src="images/logo.jpg" alt="Flavour Lab Recipe Hub logo"></a>
+
+      <!-- Navigation Bar -->
+      <nav>
+        <ul class="nav-list">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="chinese.html">Chinese</a></li>
+          <li><a href="italian.html">Italian</a></li>
+          <li><a href="spanish.html">Spanish</a></li>
+          <li><a href="pakistani.html">Pakistani</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ===== Main Content ===== -->
+  <main class="container">
+
+    <!-- Main Heading -->
+    <h1>Welcome to Flavour Lab</h1>
+
+    <!-- Hero Section -->
+    <section class="two-columns section-gap">
+      <img src="images/hero.jpg" alt="Colourful spread of home-cooked dishes and drinks from the Flavour Lab kitchen">
+      <div class="text-side">
+        <p class="brand-name">Flavour Lab</p>
+        <p class="brand-sub">RECIPE HUB</p>
+        <p>Cook beyond your everyday meals. Explore dishes and drinks from four cuisines, with clear steps for every recipe.</p>
+        <a class="btn" href="#explore-cuisines">Explore cuisines</a>
+      </div>
+    </section>
+
+    <!-- Explore by Cuisine -->
+    <section id="explore-cuisines" class="section-gap">
+      <h2>Explore by Cuisine</h2>
+      <div class="cuisine-grid">
+
+      <!-- Cuisine Card: Chinese -->
+      <article class="cuisine-card">
+        <img src="images/chinese-cuisine.jpg" alt="Table of Chinese dishes with noodles, fried rice and a pot of tea">
+        <div class="card-text">
+          <h3>Chinese</h3>
+          <p>Noodles, rice, teas and cold drinks</p>
+          <a href="chinese.html">Explore Chinese recipes</a>
+        </div>
+      </article>
+
+      <!-- Cuisine Card: Italian -->
+      <article class="cuisine-card">
+        <img src="images/italian-cuisine.jpg" alt="Italian meal with pasta, pizza and a cup of coffee">
+        <div class="card-text">
+          <h3>Italian</h3>
+          <p>Pasta, pizza, coffee and lemonade</p>
+          <a href="italian.html">Explore Italian recipes</a>
+        </div>
+      </article>
+
+      <!-- Cuisine Card: Spanish -->
+      <article class="cuisine-card">
+        <img src="images/spanish-cuisine.jpg" alt="Spanish tapas and paella served with a fruit drink">
+        <div class="card-text">
+          <h3>Spanish</h3>
+          <p>Tapas, mains, horchata and coolers</p>
+          <a href="spanish.html">Explore Spanish recipes</a>
+        </div>
+      </article>
+
+      <!-- Cuisine Card: Pakistani -->
+      <article class="cuisine-card">
+        <img src="images/pakistani-cuisine.jpg" alt="Pakistani meal with chicken karahi, kebabs and cups of chai">
+        <div class="card-text">
+          <h3>Pakistani</h3>
+          <p>Curries, BBQ, chai and sharbat</p>
+          <a href="pakistani.html">Explore Pakistani recipes</a>
+        </div>
+      </article>
+
+      </div>
+    </section>
+
+    <!-- Dishes and Drinks in Every Cuisine -->
+    <section class="info-box section-gap">
+      <h2>Dishes and Drinks in Every Cuisine</h2>
+      <p>Each cuisine page has a Dishes section and a Drinks section, so you can plan a whole meal in one place.</p>
+    </section>
+
+    <!-- Featured Recipe -->
+    <section class="section-gap">
+      <h2>Featured Recipe</h2>
+      <div class="two-columns">
+        <img src="images/chicken-karahi.jpg" alt="Chicken karahi in a black wok with tomatoes, green chillies and fresh coriander">
+        <div class="text-side">
+          <h3>Chicken Karahi</h3>
+          <p class="meta">45 min &bull; Medium &bull; Serves 4</p>
+          <p>A rich, spicy tomato and chicken curry from Pakistan, cooked in a karahi (wok) and best served with fresh naan.</p>
+          <a class="btn" href="pakistani.html#dishes">Go to cuisine page</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Read a Recipe Card -->
+    <section>
+      <h2>How to Read a Recipe Card</h2>
+      <p>Every recipe card shows the same things in the same order.</p>
+      <ol class="read-card-steps">
+        <li>Time <small>How long it takes</small></li>
+        <li>Difficulty <small>Easy, Medium or Hard</small></li>
+        <li>Servings <small>How many it feeds</small></li>
+        <li>Ingredients <small>What you need</small></li>
+        <li>Steps <small>How to cook it</small></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <p>Flavour Lab &bull; hello@flavourlab.com &bull; &copy; 2026</p>
+  </footer>
+
+</body>
+</html>
