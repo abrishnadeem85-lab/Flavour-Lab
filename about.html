@@ -37,21 +37,15 @@
   </header>
 
   <!-- ===== Main Content ===== -->
-  <main class="container">
+  <main class="container about-page">
 
-    <!-- Page Heading and Intro -->
-    <section class="section-gap">
-      <h1>Contact and About Us</h1>
-      <p>Find out who is behind Flavour Lab and how to get in touch with us.</p>
-      <p class="jump-links">Jump to:
-        <a class="btn" href="#about">About Us</a>
-        <a class="btn" href="#contact">Contact</a>
-      </p>
-    </section>
+    <!-- Page Heading -->
+    <h1>Contact and About Us</h1>
 
-    <!-- About Us Section (dark brown bar) -->
-    <section id="about" class="section-gap">
-      <h2 class="section-bar bar-dishes">About Us <span>Who we are</span></h2>
+    <!-- ===== About Us ===== -->
+    <section id="about">
+      <h2>About Us</h2>
+
       <!-- Our Purpose -->
       <h3>Our purpose</h3>
       <p>Flavour Lab was created to help people cook beyond their everyday meals. We believe good food should be easy to follow, so every recipe has clear quantities and simple steps that a beginner can try at home. Each cuisine page also pairs dishes with drinks, so you can plan a complete meal in one place.</p>
@@ -70,31 +64,53 @@
       </ul>
     </section>
 
-    <!-- Contact Section (terracotta bar) -->
-    <section id="contact" class="section-gap">
-      <h2 class="section-bar bar-drinks">Contact Us <span>Say hello</span></h2>
-      <div class="contact-box">
-        <p>Questions, feedback or a recipe you would like to see on Flavour Lab? Send us an email.</p>
-        <p><strong>Email:</strong> <a href="mailto:hello@flavourlab.com">hello@flavourlab.com</a></p>
-        <a class="btn" href="mailto:hello@flavourlab.com?subject=Recipe%20idea%20for%20Flavour%20Lab">Suggest a recipe</a>
-      </div>
+    <!-- ===== Contact Us ===== -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Questions, feedback or a recipe you would like to see on Flavour Lab? Send us a message or email us at <a href="mailto:hello@flavourlab.com">hello@flavourlab.com</a>.</p>
 
-      <!-- Common Questions -->
-      <h3>Common questions</h3>
-      <p><strong>Does every cuisine page have drinks?</strong><br>Yes. Each cuisine page has a Dishes section and a Drinks section.</p>
-      <p><strong>How do I read a recipe card?</strong><br>Each card shows the time, difficulty and servings first, then the ingredients and the steps.</p>
-      <p><strong>Can I suggest a recipe?</strong><br>Yes. Use the Suggest a recipe button above to email us your idea.</p>
+      <!-- Contact Form: opens the visitor's email app with the message filled in -->
+      <form action="mailto:hello@flavourlab.com" method="post" enctype="text/plain">
+
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option>Recipe suggestion</option>
+          <option>Feedback</option>
+          <option>Question</option>
+          <option>Other</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
     </section>
 
-    <!-- Links to the Cuisines -->
-    <section class="other-cuisines">
-      <h2>Ready to cook?</h2>
-      <ul class="other-links">
-        <li><a class="btn" href="chinese.html">Chinese Cuisine</a></li>
-        <li><a class="btn" href="italian.html">Italian Cuisine</a></li>
-        <li><a class="btn" href="spanish.html">Spanish Cuisine</a></li>
-        <li><a class="btn" href="pakistani.html">Pakistani Cuisine</a></li>
-      </ul>
+    <!-- ===== Common Questions (click a question to open it) ===== -->
+    <section id="faq">
+      <h2>Common Questions</h2>
+
+      <details>
+        <summary>Does every cuisine page have drinks?</summary>
+        <p>Yes. Each cuisine page has a Dishes section and a Drinks section.</p>
+      </details>
+
+      <details>
+        <summary>How do I read a recipe card?</summary>
+        <p>Each card shows the time, difficulty and servings first, then the ingredients and the steps.</p>
+      </details>
+
+      <details>
+        <summary>Can I suggest a recipe?</summary>
+        <p>Yes. Choose "Recipe suggestion" as the topic in the contact form above and tell us your idea.</p>
+      </details>
     </section>
 
   </main>
